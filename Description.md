@@ -1,1 +1,5 @@
 Sophisticated Storage: In Motion brings the customization and functionality of Sophisticated Storage to minecarts! This addon allows you to use sophisticated barrels, chests, and shulker boxes as storage options in minecarts, offering the perfect blend of mobility and advanced storage solutions. Enjoy all the unique features of sophisticated storage blocks, including upgrades, dual-color customization, and material-based appearances, now in motion. Whether transporting items across your world or setting up dynamic logistics systems.
+
+![Sophisticated Storage in Motion minecarts](https://github.com/user-attachments/assets/685e2377-58c9-470a-8e49-c25169ddd5c4)
+
+Minecarts are the first step, there's more QoL coming up and other vanilla entities that use chest are planned to have support for sophisticated added as well.
